@@ -1,0 +1,17 @@
+{
+  "name": "master-backend-sql-bullmq",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "bullmq": "^5.66.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  }
+}
